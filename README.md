@@ -9,7 +9,7 @@ generation, DDIM inversion, and audio diffusion, in one cleanly packaged library
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Code style: ruff](https://img.shields.io/badge/style-ruff-261230.svg)](https://github.com/astral-sh/ruff)
-[![Tests](https://img.shields.io/badge/tests-34%20passing-brightgreen.svg)](tests/)
+[![Tests](https://img.shields.io/badge/tests-60%20passing-brightgreen.svg)](tests/)
 
 </div>
 
@@ -89,7 +89,7 @@ Everything here was executed and checked on a CPU-only machine:
 
 | Check | Result |
 | --- | --- |
-| `pytest` (scheduler math, UNet, sampling, inversion, audio, smoke-train) | **34 passing** |
+| `pytest` (scheduler math, UNet, sampling, inversion, audio, smoke-train) | **60 passing** |
 | `ruff check .` | **clean** |
 | Notebook 01 (fine-tuning) executes end-to-end | ✅ produces coherent images |
 | Notebook 02 (class-conditioned) executes end-to-end | ✅ |
