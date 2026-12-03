@@ -11,4 +11,4 @@
 #   pip install -e .
 #
 # Optional: xformers for memory-efficient attention with Stable Diffusion.
-xformers>=0.0.35 ; platform_system != "Darwin"
+xformers>=0.0.36 ; platform_system != "Darwin"
